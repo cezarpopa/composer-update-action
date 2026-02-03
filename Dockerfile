@@ -1,4 +1,4 @@
-FROM php:cli
+FROM php:8.5.3RC1-trixie
 
 # php
 RUN apt-get update \
